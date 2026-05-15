@@ -22,9 +22,7 @@
 
 ---
 
-## 📥 Installation
-
-Installing instructions are coming soon!
+Will be replaced with Flutter, because it's easier to mantain then to all devices.
 
 ---
 
